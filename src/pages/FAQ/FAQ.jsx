@@ -50,6 +50,10 @@ const faqs = [
     answer: 'Yes. On the website, open Connect and use the Chats and Groups tabs to switch views. Group conversations and direct chats remain separate.',
   },
   {
+    question: 'How do group message read receipts work?',
+    answer: 'In a group, long-press a message you sent and choose “Read by” to see members who have read it and their read times. Only the sender of that message can view its read receipts.',
+  },
+  {
     question: 'Can I view chat photos, videos and files without leaving the website?',
     answer: 'Yes. Open an attachment from a chat to view it in the in-page viewer. Photos and videos also show a preview in the conversation before you open them.',
   },
