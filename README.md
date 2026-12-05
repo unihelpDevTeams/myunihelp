@@ -1,28 +1,32 @@
-# UniHelp Docs
+# MyUniHelp (UniHelp Docs)
 
-The UniHelp product guide and support website, built with React, Vite, Tailwind CSS and React Router. It documents the current UniHelp mobile app, including its study tools, productivity features, community, marketplace, Premium plans and account support.
+> Documentation and landing site for **UniHelp**, built with **React 19**, **Vite**, **React Router**, and **Tailwind CSS v4**.
 
-## Run locally
+## Tech Stack
 
-```bash
-npm install
-npm run dev
-```
+- **Framework:** React `^19.2.8` + Vite
+- **Routing:** `react-router-dom` `^7.18.4`
+- **Styling & Icons:** Tailwind CSS `^4.3.3`, `lucide-react`
 
-Vite prints the local development URL after the server starts.
+## Getting Started
 
-## Validate and build
+1. **Install dependencies**
 
-```bash
-npm run lint
-npm run build
-```
+   ```bash
+   npm install
+   ```
 
-## Project structure
+2. **Start the development server**
 
-- `src/pages/` contains the home, product guide, FAQ, download and legal pages.
-- `src/data/productContent.js` contains the feature guide, privacy categories, app permissions, Premium details and upload rules used by the documentation pages.
-- `src/sections/home/` contains the home page sections.
-- `src/components/layout/` contains the shared navigation and footer.
+   ```bash
+   npm run dev
+   ```
 
-Keep the product guide and FAQs aligned with the actual mobile app when its features or access rules change.
+## Scripts
+
+| Command | Description |
+| :--- | :--- |
+| `npm run dev` | Start Vite dev server |
+| `npm run build` | Build production bundle |
+| `npm run preview` | Preview production build |
+| `npm run lint` | Run ESLint |
